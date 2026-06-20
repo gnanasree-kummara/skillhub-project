@@ -1,0 +1,523 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #f4f7fc,
+    #eef4ff
+  );
+}
+
+/* NAVBAR */
+
+nav {
+  height: 70px;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+nav h2 {
+  cursor: pointer;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.theme-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* DROPDOWN */
+
+.dropdown {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: white;
+  width: 180px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.dropdown a {
+  color: black;
+  padding: 12px;
+  text-decoration: none;
+}
+
+.dropdown a:hover {
+  background: #f5f5f5;
+}
+
+/* LAYOUT */
+
+.layout {
+  display: flex;
+  min-height: calc(100vh - 140px);
+}
+
+main {
+  flex: 1;
+  padding: 25px;
+}
+
+/* SIDEBAR */
+
+aside {
+  width: 230px;
+  background: #1f1f1f;
+  color: white;
+  padding: 20px;
+}
+
+aside h3 {
+  margin-bottom: 15px;
+}
+
+aside p {
+  margin-bottom: 12px;
+}
+
+aside a {
+  text-decoration: none;
+  color: white;
+}
+
+aside a:hover {
+  color: #00bfff;
+}
+
+aside hr {
+  margin: 20px 0;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f3f8ff
+  );
+
+  padding: 50px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+
+  box-shadow:
+    0 10px 30px rgba(
+      0,
+      123,
+      255,
+      0.08
+    );
+}
+
+.hero h1 {
+  margin-bottom: 15px;
+  color: #222;
+  font-size: 2.5rem;
+}
+
+.hero p {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.hero button {
+  padding: 12px 22px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: #0056b3;
+}
+
+/* SEARCH */
+
+.search {
+  width: 400px;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: white;
+
+  box-shadow:
+    0 4px 12px rgba(
+      0,
+      0,
+      0,
+      0.08
+    );
+
+  margin-bottom: 30px;
+}
+/* COURSES */
+
+.courses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* CARD */
+
+.card {
+  background: white;
+  width: 280px;
+  min-height: 220px;
+
+  padding: 20px;
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  border: 1px solid #f0f0f0;
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.course-icon {
+  color: #007bff;
+  font-size: 28px;
+}
+
+.card h2 {
+  font-size: 1.9rem;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.card p {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* BUTTONS */
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.view-btn {
+  flex: 1;
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #007bff,
+    #00c6ff
+  );
+
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.view-btn:hover {
+  opacity: 0.9;
+}
+
+.delete-btn {
+  width: 50px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #ff4d4d;
+  color: white;
+
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #e63946;
+}
+
+.details-btn {
+  width: 100%;
+
+  margin-top: 12px;
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #6c63ff,
+    #8b5cf6
+  );
+
+  color: white;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.details-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.course-wrapper {
+  width: 280px;
+}
+
+/* MODAL */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+
+  width: 450px;
+
+  padding: 35px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 35px rgba(
+      0,
+      0,
+      0,
+      0.25
+    );
+}
+
+.modal h2 {
+  margin-bottom: 15px;
+}
+
+.modal p {
+  margin-bottom: 20px;
+}
+
+.modal button {
+  padding: 10px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* PAGE */
+
+.page-container {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+}
+
+.page-container h1 {
+  margin-bottom: 20px;
+}
+
+/* FORM */
+
+form {
+  max-width: 500px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+button[type="submit"] {
+  padding: 12px 20px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* COURSE PAGE */
+
+.course-item {
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #f5f5f5;
+}
+
+/* FOOTER */
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* DARK MODE */
+
+.dark {
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+.dark .hero,
+.dark .card,
+.dark .page-container,
+.dark .modal {
+  background: #2d2d2d;
+  color: white;
+}
+
+.dark .course-item {
+  background: #3d3d3d;
+}
+
+.dark input,
+.dark textarea {
+  background: #444;
+  color: white;
+  border: 1px solid #666;
+}
+
+.dark nav {
+  background: black;
+}
+
+.dark aside {
+  background: #111;
+}
+
+.dark .hero h1,
+.dark .hero p,
+.dark .card h2,
+.dark .card p,
+.dark .page-container h1,
+.dark .modal h2,
+.dark .modal p {
+  color: white;
+}
+
+.dark .search {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+  .layout {
+    flex-direction: column;
+  }
+
+  aside {
+    width: 100%;
+  }
+
+  nav {
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .courses {
+    justify-content: center;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .modal {
+    width: 90%;
+  }
+}
